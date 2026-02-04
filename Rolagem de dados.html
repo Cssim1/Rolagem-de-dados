@@ -1,0 +1,64 @@
+<!DOCTYPE html> 
+<html lang="pt-BR"> 
+
+    <head> 
+        <meta name="viewPort" content="width=device-width, initial-scale=1.0"
+        <meta charset = "utf-8">
+        <title>rolagem de dados</title> 
+        <link rel="stylesheet" href="./style/style.css">
+
+    </head> 
+    <body> 
+
+        <div id="interface">
+            <button id="mostrarOpcoes">⚙️</button>
+            <h1>Escolha seu dado</h1>
+            <div id="botaoDados">
+                <button class="dado-btn" data-lados="4">D4</button>
+                <button class="dado-btn" data-lados="6">D6</button>
+                <button class="dado-btn" data-lados="8">D8</button>
+                <button class="dado-btn" data-lados="10">D10</button>
+                <button class="dado-btn" data-lados="12">D12</button>
+                <button class="dado-btn" data-lados="20">D20</button>
+                <button class="dado-btn" data-lados="100">D100</button>
+            </div> 
+
+            <div>
+                <label for="quantidade">Quantidade</label>
+                <input id="quantidade" type="number" min="1" value="1" required />
+            </div>
+
+            <div>
+                <label for="gerados">Numeros Gerados:</label>
+                <div id="numeros"></div>
+                <label for="total">Total:</label>
+                <div id="resultado"></div>
+                <div id="critico"></div>
+                <div id="erro"></div>
+            </div>
+
+        </div>
+
+        <div id="configuracoes">
+            <div id="opcoes">
+                <h2>Opções</h2>
+                <button id="mostrarHistorico">Ver Historico</button>
+                <button id="limparHistorico">Limpar Historico</button>
+                <button id="comSom">
+                    <span id="semSom">🔊</span>
+                </button>
+                <button id="alterarTema">Tema escuro</button>
+            </div>
+        </div>
+
+        <div id="historicoContainer">
+            <h2>Historico de Rolagens</h2>
+            <div id="historico"></div>
+
+        </div>
+
+        <audio id="roll" src="roll.mp3" preload="auto"></audio>
+        
+        <script src="./script/script.js"></script>
+    </body> 
+</html>

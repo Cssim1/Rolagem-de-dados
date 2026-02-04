@@ -1,0 +1,186 @@
+body {
+    font-family: arial, sans-serif;
+    background: #121212;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+body.claro {
+    background:#f0f0f0;
+    color: #121212;
+}
+
+body.claro #historicoContainer , body.claro #interface, body.claro #opcoes {
+    background: #ffffff;
+}
+
+#historicoContainer, #interface {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 1px;
+    border: 1px solid #333;
+    font-size: 1rem;
+}
+
+#numeros, #resultado, #critico, #erro {
+    margin-top: 10px;
+    font-size: 1rem;
+    padding: 5px;
+}
+
+#historicoContainer {
+    display: none;
+}
+
+#historico > div {
+    background: #333;
+    padding: 10px;
+    margin-top: 10px;
+    border-left: 4px solid #4caf50;
+    border-radius: 8px;
+}
+
+body.claro #historico>div {
+    background: #ddd;
+}
+
+#mostrarHistorico, #limparHistorico {
+    width: 48%;
+    display: inline-block;
+}
+
+body.claro #mostrarHistorico, body.claro #limparHistorico, body.claro #comSom, body.claro #alterarTema {
+    background: #ccc;
+    color: #000;
+}
+
+hr {
+    border: none;
+    border-top: 10px solid #ccc;
+    margin: 10px 0;
+}
+
+#botaoDados {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.dado-btn {
+    background-color:#333 ;
+    border: 1px solid #4caf50;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dado-btn:hover {
+    background-color: #4caf50;
+}
+
+#mostrarOpcoes {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    z-index: 1000;
+    color: #f0f0f0;
+}
+
+#opcoes {
+    display: none;
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    width: 200px;
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+#opcoes button {
+    background-color: #444;
+    border: none;
+    color: #fff;
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#opcoes button:hover {
+    background-color: #4caf50;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px);}
+    to { opacity: 1; transform: translateY(0)}
+}
+
+#configuracoes {
+    position: static;
+    margin-bottom: 20px;
+    top: 20px;
+    left: 20px;
+}
+
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    #interface, #opcoes {
+        width: 100%;
+        padding: 10px;
+    }
+
+    #botaoDados {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .dado-btn {
+        width: 100%;
+        font-size: 1.2rem;
+    }
+
+    #quantidade {
+        font-size: 1.2rem;
+    }
+
+    #mostrarOpcoes {
+        font-size: 2rem;
+    }
+
+}
